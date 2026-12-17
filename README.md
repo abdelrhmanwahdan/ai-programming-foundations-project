@@ -9,7 +9,7 @@ This project is a reproducible data workflow built with Python. It loads the Tit
 ## How to Run
 
 1. Clone this repo and `cd` into it.
-2. (Recommended) Create a virtual environment, then install dependencies:
+2. Use Python 3.12 or newer (required by the pinned packages). (Recommended) Create a virtual environment, then install dependencies:
    ```bash
    python -m venv .venv && source .venv/bin/activate
    pip install -r requirements.txt
